@@ -1,4 +1,5 @@
-Coded in collaboration with @imperial-fool
+This project is currently in progress. 
+Coded in collaboration with @imperial-fool.
 
 Resources:
 
