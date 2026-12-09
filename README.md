@@ -15,8 +15,10 @@ https://github.com/adafruit/Adafruit_SH110x/blob/master/examples/OLED_featherwin
 
 Component documentations:
 
-Feather M0 (microcontroller)- 
+Feather M0 Proto- 
 https://learn.adafruit.com/adafruit-feather-m0-basic-proto
+Feather M0 Adalogger-
+https://learn.adafruit.com/adafruit-feather-m0-adalogger/
 Temp sensor- 
 https://learn.adafruit.com/adafruit-htu21d-f-temperature-humidity-sensor
 Light sensor- 
