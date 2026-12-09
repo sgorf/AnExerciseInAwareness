@@ -1,3 +1,7 @@
+Coded in collaboration with @imperial-fool
+
+Resources:
+
 Other sample codes:
 
 HTU31D + OLED- 
